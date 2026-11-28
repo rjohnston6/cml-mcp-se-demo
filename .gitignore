@@ -10,3 +10,6 @@ __pycache__/
 .claude/settings.local.json
 .DS_Store
 ansible/inventory/generated*.yml
+
+# Zensical build output
+site/

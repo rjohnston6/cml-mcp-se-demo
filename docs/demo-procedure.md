@@ -19,7 +19,7 @@ four-router IS-IS and iBGP lab, using natural-language prompts.
 
 ## Prerequisites
 
-- Claude Code with this repository open (see [README.md](../README.md)).
+- Claude Code with this repository open (see [README.md](https://github.com/rjohnston6/cml-mcp-se-demo/blob/main/README.md)).
 - A reachable CML server with the MCP server enabled, and credentials in
   `.env` (copy `.env.example`).
 - `.mcp.json` starts `scripts/cml-mcp.sh`, which loads `.env`, builds the
@@ -172,8 +172,8 @@ Prompt:
 The CML export contains only the original startup configs. Claude therefore
 also runs `show running-config` on each router and writes the running
 configs into the exported topology. The result is
-[labs/isis-ibgp-full-mesh.yaml](../labs/isis-ibgp-full-mesh.yaml), which can
-be imported back into CML.
+[labs/isis-ibgp-full-mesh.yaml](https://github.com/rjohnston6/cml-mcp-se-demo/blob/main/labs/isis-ibgp-full-mesh.yaml)
+and it can be imported back into CML.
 
 ### 8. Clean up
 
@@ -187,8 +187,9 @@ the labs to confirm.
 ## Safety rules
 
 - The lab named `x-arch` is never deleted, wiped or stopped. This rule is in
-  [CLAUDE.md](../CLAUDE.md). The CML MCP tools take only a lab ID, so this is
-  enforced by instruction. Use CML lab permissions for a hard guarantee.
+  [CLAUDE.md](https://github.com/rjohnston6/cml-mcp-se-demo/blob/main/CLAUDE.md).
+  The CML MCP tools take only a lab ID, so this is enforced by instruction.
+  Use CML lab permissions for a hard guarantee.
 - Claude asks for confirmation before destructive actions.
 - Credentials stay in `.env`, which is gitignored and denied in
   `.claude/settings.json`.
