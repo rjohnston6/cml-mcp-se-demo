@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "cml": {
+      "type": "stdio",
       "command": "bash",
       "args": ["scripts/cml-mcp.sh"]
     }

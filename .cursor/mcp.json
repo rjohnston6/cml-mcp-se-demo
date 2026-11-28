@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cml": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["${workspaceFolder}/scripts/cml-mcp.sh"]
+    }
+  }
+}

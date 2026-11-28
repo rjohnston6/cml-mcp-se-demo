@@ -1,0 +1,7 @@
+# Keep secrets away from Cursor's agent, tab completion and @ references.
+# Note: this does not block terminal or MCP tool access (see
+# docs/other-ai-tools.md).
+.env
+.env.*
+!.env.example
+.certs/

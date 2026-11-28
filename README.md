@@ -38,4 +38,5 @@ default rules, configured in `.markdownlint-cli2.jsonc`:
 npx markdownlint-cli2
 ```
 
-See [CLAUDE.md](CLAUDE.md) for conventions and the demo flow.
+See [AGENTS.md](AGENTS.md) for conventions and the demo flow. For Cursor and
+GitHub Copilot, see [docs/other-ai-tools.md](docs/other-ai-tools.md).

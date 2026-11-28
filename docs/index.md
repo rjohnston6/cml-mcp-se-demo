@@ -17,6 +17,8 @@ scripted follow-up work.
 
 - Follow the [demo procedure](demo-procedure.md) for the full walkthrough,
   including a diagram of the network.
+- Read how to use the project with
+  [other AI tools](other-ai-tools.md) such as Cursor and GitHub Copilot.
 - Browse the
   [source repository](https://github.com/rjohnston6/cml-mcp-se-demo) for the
   scripts, Ansible content and exported lab.
