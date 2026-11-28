@@ -4,6 +4,13 @@ on:
     branches:
       - master
       - main
+    # Only rebuild the site when something that affects it changes
+    paths:
+      - "docs/**"
+      - "zensical.toml"
+      - "uv.lock"
+      - ".github/workflows/docs.yml"
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
