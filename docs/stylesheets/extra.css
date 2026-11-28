@@ -1,0 +1,23 @@
+/* "Prompt" callouts: !!! prompt "Prompt" */
+:root {
+  --prompt-color: #02c8ff;
+  --md-admonition-icon--prompt: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 19V7H4v12h16M20 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5c0-1.11.9-2 2-2h16m-7 14v-2h5v2h-5m-3.42-4-4.01-4H8.4l3.3 3.3c.39.39.39 1.03 0 1.42L8.42 17H5.59l3.99-4Z"/></svg>');
+}
+
+.admonition.prompt,
+details.prompt {
+  border-color: var(--prompt-color);
+  border-left-width: 0.3rem;
+}
+
+.admonition.prompt > .admonition-title,
+details.prompt > summary {
+  background-color: rgb(2 200 255 / 12%);
+}
+
+.admonition.prompt > .admonition-title::before,
+details.prompt > summary::before {
+  background-color: var(--prompt-color);
+  -webkit-mask-image: var(--md-admonition-icon--prompt);
+  mask-image: var(--md-admonition-icon--prompt);
+}

@@ -18,7 +18,7 @@ nav = [
   { "Demo procedure" = "demo-procedure.md" },
 ]
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
@@ -90,6 +90,7 @@ toggle.name = "Switch to system preference"
 # link = "https://fosstodon.org/@user"
 
 [project.markdown_extensions]
+pymdownx.blocks.admonition.types = ["prompt"]
 abbr = {}
 admonition = {}
 attr_list = {}

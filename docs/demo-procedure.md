@@ -81,23 +81,32 @@ network, 198.18.1.0/24, reached through the `bridge1` external connector.
 
 ### 1. Verify the MCP connection
 
-Prompt:
+/// prompt | Prompt
 
-> Connect to CML and show me the server status and the labs.
+```text
+Connect to CML and show me the server status and the labs.
+```
+
+///
 
 Claude calls `get_cml_status` and `get_cml_labs`. Expect every compute node in
 `READY` state and a list of the existing labs.
 
 ### 2. Review the reference diagram and ask follow-up questions
 
-Prompt:
+/// prompt | Prompt
 
-> I want to deploy a new lab topology in CML. Review network.pdf for an example
-> network. Configure IS-IS, then iBGP between all routers in ASN 65000. Deploy
-> an external connection on bridge1 with an unmanaged switch. Connect the first
-> interface on each router to the switch, put it in VRF management, use
-> 198.18.1.201-210/24 and a default route to 198.18.1.1. Ask any follow-up
-> questions needed to deploy the network correctly.
+```text
+I want to deploy a new lab topology in CML. Review network.pdf for an
+example network. Configure IS-IS, then iBGP between all routers in ASN
+65000. Deploy an external connection on bridge1 with an unmanaged
+switch. Connect the first interface on each router to the switch, put it
+in VRF management, use 198.18.1.201-210/24 and a default route to
+198.18.1.1. Ask any follow-up questions needed to deploy the network
+correctly.
+```
+
+///
 
 Claude reads the PDF, lists the available node definitions with
 `get_cml_node_definitions`, and asks about the platform, management
@@ -129,10 +138,15 @@ checks each router with `send_cli_command`:
 
 ### 5. Add 20 dual-stack loopbacks
 
-Prompt:
+/// prompt | Prompt
 
-> Configure a number of loopbacks on each device and advertise them into BGP.
-> Randomly deploy as many loopbacks as needed for a total of 40 addresses.
+```text
+Configure a number of loopbacks on each device and advertise them into
+BGP. Randomly deploy as many loopbacks as needed for a total of 40
+addresses.
+```
+
+///
 
 Claude read "40 addresses" as 20 loopbacks with one IPv4 and one IPv6 address
 each. It spread them at random across the routers:
@@ -150,9 +164,13 @@ statement. The loopbacks are not in IS-IS, so they exist only in BGP.
 
 ### 6. Verify BGP and reachability
 
-Prompt:
+/// prompt | Prompt
 
-> Confirm they are advertised into BGP and reachable from all the routers.
+```text
+Confirm they are advertised into BGP and reachable from all the routers.
+```
+
+///
 
 Claude checks:
 
@@ -164,10 +182,14 @@ Claude checks:
 
 ### 7. Export the configurations
 
-Prompt:
+/// prompt | Prompt
 
-> Extract the configurations and save them to a YAML file in a directory
-> called labs.
+```text
+Extract the configurations and save them to a YAML file in a directory
+called labs.
+```
+
+///
 
 The CML export contains only the original startup configs. Claude therefore
 also runs `show running-config` on each router and writes the running
@@ -177,9 +199,13 @@ and it can be imported back into CML.
 
 ### 8. Clean up
 
-Prompt:
+/// prompt | Prompt
 
-> Clean up and remove the lab.
+```text
+Clean up and remove the lab.
+```
+
+///
 
 Claude deletes only the lab it created, using `delete_cml_lab`, then lists
 the labs to confirm.
