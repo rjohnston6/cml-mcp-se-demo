@@ -1,0 +1,9 @@
+{
+  // markdownlint-cli2 config. Uses the default rule set (all rules enabled
+  // with default settings); override individual rules below if needed.
+  "config": {
+    "default": true
+  },
+  "globs": ["**/*.md"],
+  "ignores": [".venv/**", "node_modules/**", ".claude/**"]
+}

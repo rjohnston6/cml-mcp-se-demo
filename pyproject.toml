@@ -1,0 +1,18 @@
+[project]
+name = "cml-mcp-se-demo"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "virl2-client>=2.11.0",
+]
+
+[dependency-groups]
+dev = [
+    "ansible-core>=2.21.6",
+    "ruff>=0.17.6",
+]
+
+[[tool.mypy.overrides]]
+module = "virl2_client.*"
+ignore_missing_imports = true

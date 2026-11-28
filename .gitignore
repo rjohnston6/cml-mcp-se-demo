@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.retry
+.ruff_cache/
+.certs/
+.claude/settings.local.json
+.DS_Store
+ansible/inventory/generated*.yml

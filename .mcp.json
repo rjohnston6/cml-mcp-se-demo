@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cml": {
+      "command": "bash",
+      "args": ["scripts/cml-mcp.sh"]
+    }
+  }
+}

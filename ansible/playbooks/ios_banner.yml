@@ -1,0 +1,10 @@
+---
+- name: Example - set login banner on lab routers
+  hosts: routers
+  gather_facts: false
+  tasks:
+    - name: Configure banner
+      cisco.ios.ios_banner:
+        banner: login
+        text: "Configured by Ansible via CML demo"
+        state: present
