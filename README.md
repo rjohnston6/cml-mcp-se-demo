@@ -7,7 +7,7 @@ with Python (`virl2_client`) and Ansible for scripted follow-up.
 
 ```bash
 uv sync
-cp .env.example .env   # fill in CML_MCP_URL, CML_USERNAME, CML_PASSWORD
+cp .env.example .env   # fill in CML_URL, CML_MCP_URL, CML_USERNAME, CML_PASSWORD
 uv run ansible-galaxy collection install cisco.ios ansible.netcommon
 claude                 # the project "cml" MCP server is pre-approved
 ```

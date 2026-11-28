@@ -12,8 +12,12 @@
     ],
     "deny": [
       "Read(./.env)",
-      "Read(./.env.*)",
-      "Bash(cat .env*)"
+      "Read(./.env.local)",
+      "Read(./.env.*.local)",
+      "Bash(cat .env)",
+      "Bash(cat ./.env)",
+      "Bash(cat .env.local)",
+      "Bash(cat .env.*.local)"
     ]
   },
   "enableAllProjectMcpServers": false,
