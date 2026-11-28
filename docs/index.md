@@ -30,7 +30,7 @@ git clone git@github.com:rjohnston6/cml-mcp-se-demo.git
 cd cml-mcp-se-demo
 uv sync
 cp .env.example .env   # fill in your CML details
-claude                 # the project "cml" MCP server is pre-approved
+claude                 # approve the project "cml" MCP server when asked
 ```
 
 ## License

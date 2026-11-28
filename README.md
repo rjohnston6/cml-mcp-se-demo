@@ -9,7 +9,7 @@ with Python (`virl2_client`) and Ansible for scripted follow-up.
 uv sync
 cp .env.example .env   # fill in CML_URL, CML_MCP_URL, CML_USERNAME, CML_PASSWORD
 uv run ansible-galaxy collection install cisco.ios ansible.netcommon
-claude                 # the project "cml" MCP server is pre-approved
+claude                 # approve the project "cml" MCP server when asked
 ```
 
 `.mcp.json` starts `scripts/cml-mcp.sh`, which loads `.env` itself (so it works
@@ -23,10 +23,18 @@ from the CLI and the VS Code extension) and runs the `mcp-remote` proxy via
   certificate. It uses `CML_CA_BUNDLE` if set, otherwise it exports the
   server's certificate and keeps it only if macOS already trusts it
 
-Check the connection with `claude mcp get cml`.
+The first time you run `claude` in the project, it asks you to approve the
+`cml` server from `.mcp.json`. Until you do, `claude mcp get cml` shows
+"Pending approval". After approving, the same command should show Connected.
 
 Verify with `uv run python scripts/list_labs.py`, then ask Claude:
 "List the labs on CML."
+
+Environment variables already set in your shell take priority over `.env` for
+the Python scripts, because python-dotenv does not override them.
+`scripts/cml-mcp.sh` does the opposite and uses `.env`. If a script reaches an
+unexpected server, list the names of your `CML_` variables with
+`env | grep -o '^CML_[A-Z_]*'` and unset any stale ones.
 
 ## Markdown linting
 

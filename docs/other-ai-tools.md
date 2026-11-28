@@ -35,9 +35,9 @@ treat it as a starting point.
 
 ## Claude Code
 
-Open the project and run `claude`. The `cml` server is defined in `.mcp.json`
-and pre-approved in `.claude/settings.json`. Check the connection with
-`claude mcp get cml`.
+Open the project and run `claude`. The `cml` server is defined in `.mcp.json`.
+Claude Code asks you to approve it on first run. Check the connection with
+`claude mcp get cml`, which shows "Pending approval" until you do.
 
 Claude Code reads `CLAUDE.md`, which imports `AGENTS.md`. Claude Code can also
 read `AGENTS.md` on its own when no `CLAUDE.md` exists, but this project keeps
