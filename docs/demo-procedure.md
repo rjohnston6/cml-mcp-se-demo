@@ -212,7 +212,7 @@ the labs to confirm.
 
 ## Safety rules
 
-- The lab named `x-arch` is never deleted, wiped or stopped. This rule is in
+- Claude only deletes labs it created for the demo. This rule is in
   [AGENTS.md](https://github.com/rjohnston6/cml-mcp-se-demo/blob/main/AGENTS.md).
   The CML MCP tools take only a lab ID, so this is enforced by instruction.
   Use CML lab permissions for a hard guarantee.

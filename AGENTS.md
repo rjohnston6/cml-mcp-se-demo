@@ -43,9 +43,9 @@ VS Code. See `docs/other-ai-tools.md` for Cursor and Copilot setup.
   demo-readable.
 - Destructive lab actions (wipe or delete lab or nodes) require user
   confirmation.
-- NEVER delete, wipe or stop the CML lab titled `x-arch`, no matter what is
-  asked. Check the lab title and ID before every destructive call, and skip
-  x-arch in any bulk operation.
+- Only modify, wipe or delete labs created for the demo. List the labs first,
+  check the title and ID before every destructive call, and confirm before
+  touching any other lab on the server.
 - Markdown must pass markdownlint-cli2 default rules: lines of 80 characters
   or fewer, blank lines around headings, lists and code fences, a language on
   every fenced code block, one top-level heading, and a trailing newline.

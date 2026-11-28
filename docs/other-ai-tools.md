@@ -116,13 +116,15 @@ If this matters for your environment, keep real credentials outside the
 workspace, for example in your shell profile or a keychain, and leave `.env`
 empty.
 
-### Protecting the `x-arch` lab
+### Protecting labs you care about
 
-The rule to never delete, wipe or stop the `x-arch` lab is written in
-`AGENTS.md`. That is an instruction, so an assistant can ignore it. The CML MCP
-tools take only a lab ID. For a hard guarantee, enforce it in CML itself by
-restricting the permissions of the account that the MCP server uses. The
-`set_cml_lab_permissions` tool or the CML interface can be used for that.
+`AGENTS.md` tells the assistant to touch only labs created for the demo. That
+is an instruction, so an assistant can ignore it. The CML MCP tools take only a
+lab ID. If your server holds labs that must never be deleted, enforce that in
+CML itself by restricting the permissions of the account that the MCP server
+uses. The `set_cml_lab_permissions` tool or the CML interface can be used for
+that. You can also keep a personal, uncommitted rule for your own labs, such as
+a `CLAUDE.local.md` file in Claude Code.
 
 ## Differences to expect
 
