@@ -129,6 +129,8 @@ skill.
 
 - Tested with Claude Code only: the two-router lab and the four-router mesh
   both deployed with working management connectivity.
-- The `cml` skill is installed and listed, but no lab was built with it yet.
+- The `cml` skill built the four-router mesh from `network.pdf` step by step
+  with IOSv nodes, the management network, /31 transit links and OSPF. All
+  OSPF neighbors reached FULL and the gateway ping succeeded.
 - Not tested: whether Cursor and GitHub Copilot discover the skill through
   `.agents/skills/` or the `.claude/skills` symlink.
