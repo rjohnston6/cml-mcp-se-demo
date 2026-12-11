@@ -11,6 +11,7 @@ VS Code. See `docs/other-ai-tools.md` for Cursor and Copilot setup.
 - `.cursor/mcp.json` - the same server for Cursor
 - `scripts/cml-mcp.sh` - loads `.env`, builds the auth header, trusts the CML
   certificate and starts the `mcp-remote` proxy (used by every MCP config)
+- `.agents/skills/` - shared agent skills; `.claude/skills` is a symlink to it
 - `scripts/` - Python scripts using `virl2_client` (e.g. `list_labs.py`)
 - `ansible/` - inventory and playbooks for configuring CML lab nodes
 - `labs/` - exported CML lab topologies with their configurations
@@ -37,6 +38,9 @@ VS Code. See `docs/other-ai-tools.md` for Cursor and Copilot setup.
   or print secrets, and never read `.env`.
 - Prefer the CML MCP tools for lab lifecycle actions (create, start, stop,
   inspect) when asked in natural language.
+- Every new lab gets out-of-band management connectivity unless the user says
+  otherwise. Follow the `cml-lab-management-connectivity` skill in
+  `.agents/skills/` (shared with Claude Code via the `.claude/skills` symlink).
 - Use Python and Ansible for repeatable, scripted configuration. Run Ansible
   with `--check` first.
 - Python 3.12, type hints, ruff formatting. Keep scripts small and
