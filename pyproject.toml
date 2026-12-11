@@ -17,3 +17,6 @@ dev = [
 [[tool.mypy.overrides]]
 module = "virl2_client.*"
 ignore_missing_imports = true
+
+[tool.ruff]
+extend-exclude = [".agents/skills/cml"]

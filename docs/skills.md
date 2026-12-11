@@ -94,6 +94,21 @@ skipped. The [demo procedure](demo-procedure.md) does this: its prompt asks
 for 198.18.1.201-210 in VRF `management`, which replaces the skill's pool and
 uses the VRF the skill suggests where the platform supports one.
 
+## Skill: cml (upstream)
+
+The `cml` skill comes from the
+[xorrkaz/cml-mcp](https://github.com/xorrkaz/cml-mcp/tree/main/examples/skill)
+project, the same project that provides the CML MCP server. It teaches the
+assistant the CML tool conventions: build labs step by step, connect nodes by
+interface UUID, pick the right configuration tool for each node state and lay
+out the canvas. It is copied unchanged into `.agents/skills/cml/`, so update
+it by copying the folder again. The folder must keep the name `cml`.
+
+It works alongside `cml-lab-management-connectivity`. Where the two differ,
+the project skill wins for management ports: it uses the first interface
+(`GigabitEthernet0/0` on IOSv) for management, while the upstream skill avoids
+that interface for data links.
+
 ## Adding a skill
 
 1. Create `.agents/skills/<name>/SKILL.md` with a `name` that matches the
@@ -114,5 +129,8 @@ skill.
 
 - Tested with Claude Code only: the two-router lab and the four-router mesh
   both deployed with working management connectivity.
+- The `cml` skill built the four-router mesh from `network.pdf` step by step
+  with IOSv nodes, the management network, /31 transit links and OSPF. All
+  OSPF neighbors reached FULL and the gateway ping succeeded.
 - Not tested: whether Cursor and GitHub Copilot discover the skill through
   `.agents/skills/` or the `.claude/skills` symlink.
