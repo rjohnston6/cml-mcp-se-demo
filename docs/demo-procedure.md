@@ -193,9 +193,8 @@ called labs.
 
 The CML export contains only the original startup configs. Claude therefore
 also runs `show running-config` on each router and writes the running
-configs into the exported topology. The result is
-[labs/isis-ibgp-full-mesh.yaml](https://github.com/rjohnston6/cml-mcp-se-demo/blob/main/labs/isis-ibgp-full-mesh.yaml)
-and it can be imported back into CML.
+configs into the exported topology. The resulting YAML can be imported back
+into CML. The exported lab is not included in this repository.
 
 ### 8. Clean up
 
