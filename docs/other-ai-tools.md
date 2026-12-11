@@ -25,6 +25,8 @@ treat it as a starting point.
   know how to launch a command.
 - **Plain prompts.** The prompts in the demo procedure are natural language, so
   they work with any assistant that has the CML MCP tools.
+- **One set of skills.** Skills live in `.agents/skills/`, with a
+  `.claude/skills` symlink for Claude Code. See [shared skills](skills.md).
 
 ## Prerequisites for every tool
 

@@ -16,6 +16,7 @@ repo_name = "rjohnston6/cml-mcp-se-demo"
 nav = [
   { "Home" = "index.md" },
   { "Demo procedure" = "demo-procedure.md" },
+  { "Shared skills" = "skills.md" },
   { "Using other AI tools" = "other-ai-tools.md" },
 ]
 

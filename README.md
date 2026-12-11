@@ -46,5 +46,13 @@ default rules, configured in `.markdownlint-cli2.jsonc`:
 npx markdownlint-cli2
 ```
 
+## Shared skills
+
+Agent skills live in `.agents/skills/`, and `.claude/skills` is a symlink to
+that folder so Claude Code finds them. The
+`cml-lab-management-connectivity` skill adds an external connector on
+`bridge1`, an unmanaged switch and management addresses in
+198.18.1.151-200 to every new lab. See [docs/skills.md](docs/skills.md).
+
 See [AGENTS.md](AGENTS.md) for conventions and the demo flow. For Cursor and
 GitHub Copilot, see [docs/other-ai-tools.md](docs/other-ai-tools.md).

@@ -12,11 +12,14 @@ scripted follow-up work.
   reference diagram.
 - Adding loopbacks, advertising them into BGP and verifying reachability.
 - Exporting the lab, with its running configurations, to a YAML file.
+- A shared skill that adds management connectivity to every new lab.
 
 ## Where to go next
 
 - Follow the [demo procedure](demo-procedure.md) for the full walkthrough,
   including a diagram of the network.
+- See the [shared skills](skills.md), which give every new lab management
+  connectivity automatically.
 - Read how to use the project with
   [other AI tools](other-ai-tools.md) such as Cursor and GitHub Copilot.
 - Browse the
