@@ -14,7 +14,6 @@ VS Code. See `docs/other-ai-tools.md` for Cursor and Copilot setup.
 - `.agents/skills/` - shared agent skills; `.claude/skills` is a symlink to it
 - `scripts/` - Python scripts using `virl2_client` (e.g. `list_labs.py`)
 - `ansible/` - inventory and playbooks for configuring CML lab nodes
-- `labs/` - exported CML lab topologies with their configurations
 - `docs/` - documentation site content (Zensical, published to GitHub Pages)
 - `AGENTS.md` - shared instructions; `CLAUDE.md` imports this file
 - `.claude/settings.json` - Claude Code permissions (secrets are denied)

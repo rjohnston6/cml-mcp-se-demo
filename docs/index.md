@@ -24,7 +24,7 @@ scripted follow-up work.
   [other AI tools](other-ai-tools.md) such as Cursor and GitHub Copilot.
 - Browse the
   [source repository](https://github.com/rjohnston6/cml-mcp-se-demo) for the
-  scripts, Ansible content and exported lab.
+  scripts and Ansible content.
 
 ## Quick start
 
