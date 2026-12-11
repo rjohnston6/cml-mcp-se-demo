@@ -5,5 +5,5 @@
     "default": true
   },
   "globs": ["**/*.md"],
-  "ignores": [".venv/**", "node_modules/**", ".claude/**"]
+  "ignores": [".venv/**", "node_modules/**", ".claude/**", ".agents/skills/cml/**"]
 }
