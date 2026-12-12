@@ -9,9 +9,9 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ansible-core>=2.21.6",
+    "ansible-core>=2.21.7",
     "ruff>=0.17.6",
-    "zensical>=0.1.4",
+    "zensical>=0.1.6",
 ]
 
 [[tool.mypy.overrides]]
